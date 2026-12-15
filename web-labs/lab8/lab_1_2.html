@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная работа 1. Ветвление</title>
+  <style>
+    body { font-family: "Times New Roman", serif; max-width: 900px; margin: 20px auto; padding: 0 16px; }
+    .box { border: 2px solid #777; padding: 12px 16px; }
+    table { border-collapse: collapse; width: 100%; }
+    td, th { border: 1px solid #333; padding: 4px 8px; }
+    pre { background: #f3f3f3; border: 1px solid #ccc; padding: 10px; overflow-x: auto; }
+    button { font: inherit; font-size: 14px; padding: 4px 10px; margin: 6px 6px 6px 0; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Лабораторная работа 1. Линейные алгоритмы. Ветвление.</h1>
+    <p><b>Цель работы:</b> научиться разрабатывать скрипты на языке JavaScript, реализующие линейные и разветвленные алгоритмы обработки данных.</p>
+
+    <h2>Задача №6</h2>
+    <h3>Формулировка условия:</h3>
+    <p>Упорядочить по возрастанию последовательность трёх чисел <i>x</i>, <i>y</i>, <i>z</i> (вывести на печать заданные числа в порядке возрастания). Исходные данные вводятся с помощью функции <code>prompt</code>, результаты выводятся с помощью функции <code>alert</code>.</p>
+
+    <h3>Примеры входных и выходных данных</h3>
+    <table>
+      <tr><th>Тест</th><th>Входные данные</th><th>Выходные данные</th></tr>
+      <tr><td>Тест 1</td><td>x = 3, y = 1, z = 2</td><td>1, 2, 3</td></tr>
+      <tr><td>Тест 2</td><td>x = 5, y = 5, z = -1</td><td>-1, 5, 5</td></tr>
+      <tr><td>Тест 3</td><td>x = -2.5, y = 0, z = 10</td><td>-2.5, 0, 10</td></tr>
+    </table>
+
+    <p>
+      <button onclick="task2()">Запустить скрипт на исполнение</button>
+      <button id="codeBtn" onclick="toggleCode()">Показать программный код</button>
+    </p>
+    <pre id="code" hidden></pre>
+  </div>
+
+  <script src="script_1_2.js"></script>
+  <script>
+    // Показ / скрытие программного кода скрипта
+    function toggleCode() {
+      const pre = document.getElementById('code');
+      const btn = document.getElementById('codeBtn');
+      pre.textContent = readNumber.toString() + "\n\n" + task2.toString();
+      pre.hidden = !pre.hidden;
+      btn.textContent = pre.hidden ? 'Показать программный код' : 'Скрыть программный код';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+/* ShopEasy — свои стили поверх Bootstrap 5.3 */
+:root {
+  --bs-primary: #0d1b4c;
+  --bs-primary-rgb: 13, 27, 76;
+  --bs-body-color: #0d1b4c;
+  --bs-link-color: #0d1b4c;
+  --bs-link-hover-color: #1d3a8a;
+  --bs-body-font-family: Manrope, Inter, system-ui, sans-serif;
+  --se-yellow: #ffc933;
+  --se-sky: #e6eeff;
+}
+body { font-family: var(--bs-body-font-family); color: var(--bs-body-color); }
+
+/* Кнопки в фирменных цветах */
+.btn-primary {
+  --bs-btn-bg: #0d1b4c; --bs-btn-border-color: #0d1b4c; --bs-btn-color: #fff;
+  --bs-btn-hover-bg: #1d3a8a; --bs-btn-hover-border-color: #1d3a8a; --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: #13244f; --bs-btn-active-border-color: #13244f;
+}
+.btn-warning {
+  --bs-btn-bg: #ffc933; --bs-btn-border-color: #ffc933; --bs-btn-color: #0d1b4c;
+  --bs-btn-hover-bg: #ffd35c; --bs-btn-hover-border-color: #ffd35c; --bs-btn-hover-color: #0d1b4c;
+  --bs-btn-active-bg: #f5bb1a; --bs-btn-active-border-color: #f5bb1a; --bs-btn-active-color: #0d1b4c;
+  font-weight: 700;
+}
+.btn-outline-primary {
+  --bs-btn-color: #0d1b4c; --bs-btn-border-color: #0d1b4c;
+  --bs-btn-hover-bg: #0d1b4c; --bs-btn-hover-border-color: #0d1b4c; --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: #0d1b4c; --bs-btn-active-color: #fff;
+}
+.btn, .form-control, .form-select { border-radius: 99px; }
+textarea.form-control, .form-floating > .form-control { border-radius: 14px; }
+.card { border-radius: 14px; border-color: #dde4f3; }
+.nav-pills { --bs-nav-pills-link-active-bg: #0d1b4c; --bs-nav-link-color: #0d1b4c; }
+
+/* Карусель на главной (шаблон Carousel) */
+.slide { min-height: 380px; display: flex; align-items: center; padding: 48px 0; }
+.slide-1 { background: linear-gradient(90deg, #f1f5ff, #dce7ff); }
+.slide-2 { background: linear-gradient(90deg, #fff3cc, #ffd978); }
+.slide-3 { background: linear-gradient(90deg, #e6eeff, #c9dcff); }
+/* отступы, чтобы стрелки карусели не закрывали текст */
+.slide .container { padding-left: 3.5rem; padding-right: 3.5rem; }
+.carousel-control-prev-icon, .carousel-control-next-icon { filter: invert(1); }
+.carousel-indicators [data-bs-target] { background-color: #0d1b4c; }
+
+.ic { width: 72px; height: 72px; border-radius: 50%; background: var(--se-sky); display: grid; place-items: center; font-size: 30px; margin: 0 auto 12px; }
+.cta { background: linear-gradient(90deg, #ffc933, #ffd978); border-radius: 18px; }
+footer.site-footer { background: #13244f; color: #fff; }
+footer.site-footer a { color: #fff; text-decoration: none; }
+
+/* Вход (шаблон Sign-in) */
+.form-signin { max-width: 380px; padding: 1rem; }
+
+/* Поиск */
+.thumb { aspect-ratio: 4/3; display: grid; place-items: center; font-size: 64px; background: var(--se-sky); border-radius: 14px 14px 0 0; }
+/* панель фильтров закрепляется только на широких экранах */
+.sidebar-card { position: static; }
+@media (min-width: 992px) { .sidebar-card { position: sticky; top: 88px; } }
+/* компактная кнопка в карусели на телефонах */
+@media (max-width: 575px) { .slide .btn-lg { --bs-btn-padding-x: 1rem; --bs-btn-font-size: 1rem; } }
